@@ -225,21 +225,20 @@ h2 em { color: var(--clay-dark); font-style: italic; font-weight: 400; }
 .map-water { fill: var(--moss); opacity: 0.45; }
 .map-place text, .map-marker text { fill: var(--ink); font-family: var(--sans); font-size: 11px; font-weight: 700; letter-spacing: .15em; }
 .map-place circle { fill: var(--clay); }
-.map-marker { cursor: pointer; outline: none; transition: all 0.4s ease; }
+.map-marker { cursor: pointer; outline: none; transition: all 0.3s ease; transform: none; }
 .map-marker text { fill: var(--ink); }
 .marker-dot { fill: var(--clay); stroke: var(--white); stroke-width: 3; transition: all 0.3s ease; }
 .marker-halo { fill: none; stroke: var(--clay-light); stroke-width: 1.5; transition: all 0.3s ease; }
-.marker-pulse { animation: marker-pulse 5s ease-out infinite; fill: rgba(196, 138, 94, 0.1); }
+.marker-pulse { animation: marker-pulse 4s ease-out infinite; fill: rgba(196, 138, 94, 0.15); }
 .map-marker:nth-of-type(8) .marker-pulse { animation-delay: 1.2s; }
 .map-marker:nth-of-type(9) .marker-pulse { animation-delay: 2.4s; }
-.map-marker:focus-visible .marker-dot, .map-marker:hover .marker-dot, .map-marker.is-active .marker-dot { fill: var(--white); stroke: var(--clay); stroke-width: 4; r: 7; }
-.map-marker:hover { transform: scale(1.15); }
-.map-marker.is-active { filter: drop-shadow(0 0 8px rgba(196,138,94,.4)); }
+.map-marker:hover { transform: scale(1.05); }
 
-/* Active marker styling */
-.map-marker.is-active .marker-dot { fill: var(--white); stroke: var(--clay-dark); stroke-width: 4; r: 7; }
+/* Active marker - fixed in place, no pulsing */
+.map-marker.is-active { filter: drop-shadow(0 0 6px rgba(196,138,94,.35)); transform: none !important; }
+.map-marker.is-active .marker-dot { fill: var(--white); stroke: var(--clay-dark); stroke-width: 3.5; r: 6; }
 .map-marker.is-active .marker-halo { stroke: var(--clay-dark); stroke-width: 2; }
-.map-marker.is-active .marker-pulse { animation: none; fill: var(--clay-light); }
+.map-marker.is-active .marker-pulse { animation: none; fill: var(--clay-light); opacity: 0.4; }
 
 /* Map labels on hover */
 .map-marker text { opacity: 0; transition: opacity 0.3s ease, transform 0.3s ease; pointer-events: none; }
