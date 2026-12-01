@@ -265,166 +265,133 @@ input:focus, select:focus { border-color: var(--clay-dark); box-shadow: 0 0 0 4p
   .location-card-image { height: 200px; }
 }
 
-/* Location Cards - Animated Tilt Cards */
+/* Location Cards - LocationCard with opening animation */
 .location-card-section { padding: clamp(80px, 14vw, 120px) 0; background: var(--ivory); }
 
 .location-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
 
-.location-card-wrapper { display: flex; justify-content: center; }
-
-.tilt-card {
-  position: relative;
+.location-card {
+  display: flex;
+  flex-direction: column;
   width: 100%;
   max-width: 340px;
-  height: 420px;
+  overflow: hidden;
   border-radius: var(--radius-lg);
   border: 1px solid rgba(255,255,255,.7);
   background: var(--white);
+  color: var(--ink);
   box-shadow: 0 24px 60px rgba(22,18,14,.08);
-  cursor: pointer;
-  transition: transform 0.3s ease;
-  overflow: hidden;
-  isolation: isolate;
+  text-decoration: none;
+  transition: transform 0.4s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.4s ease;
+  margin: 0 auto;
 }
-.tilt-card:hover { transform: translateY(-4px); }
-.tilt-card:active { transform: scale(0.98); }
+.location-card:hover {
+  transform: scale(1.03) translateY(-5px);
+  box-shadow: 0 30px 80px rgba(22,18,14,.12);
+}
+.location-card:active { transform: scale(0.98) translateY(0); }
 
-.card-surface {
+.location-card-image {
   position: relative;
   width: 100%;
-  height: 300px;
-  background: rgba(250,246,242,.85);
+  height: 240px;
   overflow: hidden;
 }
-
-.map-gradient {
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(circle at 50% 50%, rgba(196,138,94,.15), transparent 60%);
-  pointer-events: none;
-}
-
-.map-grid {
-  position: absolute;
-  inset: 0;
+.location-card-image img {
   width: 100%;
   height: 100%;
-  opacity: 0.05;
-  background-image: linear-gradient(rgba(45,36,32,.03) 1px, transparent 1px),
-                      linear-gradient(90deg, rgba(45,36,32,.03) 1px, transparent 1px);
-  background-size: 20px 20px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
 }
+.location-card:hover .location-card-image img { transform: scale(1.05); }
 
-.map-road {
-  position: absolute;
-  border-radius: 999px;
-}
-.road-h1 { left: 0; right: 0; top: 35%; height: 14px; background: rgba(255,255,255,.25); opacity: 0.25; }
-.road-h2 { left: 0; right: 0; top: 65%; height: 14px; background: rgba(255,255,255,.25); opacity: 0.25; }
-.road-v1 { top: 0; bottom: 0; left: 30%; width: 14px; background: rgba(255,255,255,.2); opacity: 0.2; }
-.road-v2 { top: 0; bottom: 0; left: 70%; width: 14px; background: rgba(255,255,255,.2); opacity: 0.2; }
-
-.building {
-  position: absolute;
-  background: rgba(255,255,255,.7);
-  border: 1px solid rgba(255,255,255,.6);
-  border-radius: 6px;
-  box-shadow: inset 0 1px 0 rgba(255,255,255,.9);
-}
-.b1 { top: 40%; left: 10%; width: 15%; height: 20%; }
-.b2 { top: 15%; left: 35%; width: 12%; height: 15%; }
-.b3 { top: 70%; left: 75%; width: 18%; height: 18%; }
-.b4 { top: 20%; right: 10%; width: 10%; height: 25%; }
-
-.map-pin {
-  position: absolute;
-  left: 68%;
-  top: 55%;
-  width: 24px;
-  height: 24px;
-  transform: translate(-50%, -100%);
-  cursor: pointer;
-  transition: transform 0.3s ease;
-}
-.map-pin:hover { transform: translate(-50%, -110%) scale(1.1); }
-.map-pin svg { width: 24px; height: 24px; }
-
-.map-center-glow {
-  position: absolute;
-  top: 50%; left: 50%;
-  transform: translate(-50%, -50%);
-  width: 60px; height: 60px;
-  background: radial-gradient(circle, rgba(196,138,94,.15), transparent);
-  border-radius: 50%;
-  pointer-events: none;
-  opacity: 0.6;
-}
-
-.card-content {
+.location-card-content {
   padding: 20px;
-  text-align: center;
-}
-
-.card-top {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  margin-bottom: 8px;
+  flex-direction: column;
+  gap: 16px;
 }
 
-.map-icon { color: var(--clay-dark); }
-
-.status { display: flex; align-items: center; gap: 6px; }
-
-.status-dot {
-  width: 6px; height: 6px;
-  background: var(--clay-dark);
-  border-radius: 50%;
-  animation: statusPulse 2s ease-in-out infinite;
+.location-card-text-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
-.card-title {
+.location-card-title {
   color: var(--ink);
   font-family: var(--serif-sc);
   font-size: clamp(1.8rem, 4vw, 2.4rem);
   font-weight: 400;
-  margin: 4px 0 6px 0;
+  margin: 0;
   line-height: 1.1;
   text-transform: uppercase;
   letter-spacing: .02em;
 }
 
-.card-coordinates {
+.location-card-country {
   color: var(--muted-ink);
   font-size: .85rem;
-  margin: 0 0 10px 0;
+  margin: 0;
   font-weight: 400;
 }
 
-.card-underline {
-  width: 40px;
-  height: 3px;
-  background: var(--clay);
-  border-radius: 2px;
+.location-card-button {
+  position: relative;
+  display: flex;
+  height: 44px;
+  width: 128px;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 9999px;
+  background: var(--clay-dark);
+  color: var(--white);
   margin: 0 auto;
+  transition: transform 0.2s ease;
 }
+.location-card-button:active { transform: scale(0.95); }
 
-.card-hint {
-  color: var(--muted-ink);
-  font-size: .75rem;
+.location-card-text {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.875rem;
   font-weight: 600;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-  margin-top: 12px;
+  letter-spacing: 0.02em;
+  transition: opacity 0.1s ease, transform 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+  white-space: nowrap;
+}
+.location-card:hover .location-card-text {
+  opacity: 0;
+  transform: translateX(-140%);
 }
 
-@keyframes statusPulse { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
+.location-card-icon {
+  position: absolute;
+  left: 16px;
+  transform: translateX(0);
+  transition: transform 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+}
+.location-card:hover .location-card-icon {
+  transform: translateX(70px);
+}
+.location-card-icon svg {
+  width: 16px;
+  height: 16px;
+  color: var(--white);
+}
+
+/* Remove old tilt card styles */
+.tilt-card, .card-surface, .map-gradient, .map-grid, .map-road, .building, .map-pin, .map-center-glow,
+.card-content, .card-top, .map-icon, .status, .status-dot, .card-title, .card-coordinates,
+.card-underline, .card-hint { display: none !important; }
 
 /* Mobile adjustments */
 @media (max-width: 760px) {
-  .tilt-card { max-width: 320px; height: 380px; }
-  .card-surface { height: 240px; }
+  .location-card { max-width: 320px; }
+  .location-card-image { height: 200px; }
 }
 
 /* Location Card - static HTML/CSS equivalent of React LocationCard */
