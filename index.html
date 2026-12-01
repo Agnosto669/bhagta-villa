@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="BHAGAT Villa — three considered getaways from Mumbai in Ambernath, Karjat and Bhandardara." />
+  <title>BHAGAT Villa — Make room for a slower day</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@300;400;500;600;700&family=Playfair+Display+SC:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas class="topographic-bg" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="#top" aria-label="BHAGAT Villa home">
+      <span class="brand-mark" aria-hidden="true">B</span>
+      <span class="brand-name">BHAGAT <em>Villa</em></span>
+    </a>
+    <nav class="desktop-nav" id="site-navigation" aria-label="Primary navigation">
+      <a href="#stays">Our stays</a>
+      <a href="#feels-like">The feeling</a>
+      <a href="#book">Plan a stay</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation">
+      <span></span><span></span>
+    </button>
+    <a class="header-cta" href="#book">Check dates <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow light-eyebrow"><span></span> Three places to exhale</p>
+        <h1 id="hero-title">Make room for<br /><i>a slower day.</i></h1>
+        <p class="hero-intro">Private villas, close enough for a weekend and far enough to feel like one. Find your way out of Mumbai.</p>
+        <a class="button button-primary" href="#stays">Choose your escape <span aria-hidden="true">↓</span></a>
+      </div>
+      <canvas id="topographic" class="hero-topographic" aria-hidden="true"></canvas>
+      <div class="hero-fire" aria-hidden="true">
+        <div class="fire-layer"></div>
+        <div class="fire-layer"></div>
+        <div class="fire-layer"></div>
+        <div class="fire-ember" style="left: 10%; top: 70%; width: 12px; height: 12px; animation-delay: 0s;"></div>
+        <div class="fire-ember" style="left: 30%; top: 80%; width: 8px; height: 8px; animation-delay: 1s;"></div>
+        <div class="fire-ember" style="left: 50%; top: 75%; width: 10px; height: 10px; animation-delay: 2s;"></div>
+        <div class="fire-ember" style="left: 70%; top: 85%; width: 14px; height: 14px; animation-delay: 3s;"></div>
+        <div class="fire-ember" style="left: 85%; top: 72%; width: 9px; height: 9px; animation-delay: 4s;"></div>
+        <div class="fire-ember" style="left: 15%; top: 88%; width: 11px; height: 11px; animation-delay: 5s;"></div>
+      </div>
+      <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
+      <div class="hero-note" aria-label="BHAGAT Villa details">
+        <span class="note-line"></span>
+        <p>Thoughtful stays<br /><strong>in the Western Ghats</strong></p>
+      </div>
+      <div class="hero-orbit hero-orbit-one" aria-hidden="true"></div>
+      <div class="hero-orbit hero-orbit-two" aria-hidden="true"></div>
+    </section>
+
+    <section class="intro-section reveal" aria-labelledby="intro-title" style="position: relative;">
+      <div class="fire-bg" aria-hidden="true">
+        <div class="fire-layer"></div>
+        <div class="fire-layer"></div>
+        <div class="fire-layer"></div>
+      </div>
+      <div class="section-wrap reveal">
+        <div class="intro-side-flame left" aria-hidden="true"></div>
+        <div class="intro-side-flame right" aria-hidden="true"></div>
+        <div class="intro-side-ember left" style="top: 35%; width: 10px; height: 10px; animation-delay: 0s;"></div>
+        <div class="intro-side-ember left" style="top: 55%; width: 8px; height: 8px; animation-delay: 1s;"></div>
+        <div class="intro-side-ember left" style="top: 75%; width: 12px; height: 12px; animation-delay: 2s;"></div>
+        <div class="intro-side-ember right" style="top: 30%; width: 11px; height: 11px; animation-delay: 0s;"></div>
+        <div class="intro-side-ember right" style="top: 60%; width: 9px; height: 9px; animation-delay: 1s;"></div>
+        <div class="intro-side-ember right" style="top: 80%; width: 10px; height: 10px; animation-delay: 2s;"></div>
+        <div class="section-kicker reveal"><span>01</span><span class="kicker-rule"></span><span>Find your quiet</span></div>
+        <div class="intro-grid">
+          <h2 id="intro-title" class="reveal">Three addresses.<br /><em>One warm welcome.</em></h2>
+          <div class="intro-body reveal">
+            <p>From quick garden mornings to lake-side sunsets, each BHAGAT Villa is made for unhurried time together.</p>
+            <p class="micro-copy reveal"><span class="micro-dot"></span> All locations are mapped from Mumbai</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stays-section reveal" id="stays" aria-labelledby="stays-title" style="position: relative;">
+      <div class="fire-bg" aria-hidden="true">
+        <div class="fire-layer"></div>
+        <div class="fire-layer"></div>
+        <div class="fire-layer"></div>
+      </div>
+      <div class="section-wrap reveal">
+        <div class="section-heading-row reveal">
+          <div>
+            <div class="section-kicker reveal"><span>02</span><span class="kicker-rule"></span><span>Pick a direction</span></div>
+            <h2 id="stays-title" class="reveal">Where will you<br /><em>go this weekend?</em></h2>
+          </div>
+          <p class="section-side-note reveal">Tap a marker to open a stay.</p>
+        </div>
+
+      <div class="stay-explorer reveal">
+        <div class="map-panel reveal" aria-label="Stylised map showing BHAGAT Villa locations from Mumbai">
+          <div class="map-topline"><span class="map-label">WESTERN GHATS / MH</span><span class="map-compass" aria-hidden="true">N<br /><span>+</span></span></div>
+          <svg class="map-illustration" viewBox="0 0 600 480" role="img" aria-labelledby="map-title map-desc">
+            <title id="map-title">BHAGAT Villa locations</title>
+            <desc id="map-desc">A stylised topographic map showing Mumbai and three villa locations: Ambernath, Karjat and Bhandardara.</desc>
+            <path class="map-land" d="M80 32 C163 9 209 50 279 39 C361 26 444 54 498 111 C539 155 522 223 548 286 C568 338 531 396 473 429 C411 465 334 444 273 456 C205 469 171 432 110 416 C53 400 33 344 49 288 C68 220 21 166 49 103 C60 78 49 47 80 32Z" />
+            <path class="contour contour-one" d="M80 107 C155 61 224 86 288 75 C367 61 438 85 483 141 C520 189 470 225 505 284 C536 339 480 388 415 402 C337 419 288 396 218 423 C154 448 116 390 99 343 C76 283 110 235 76 187 C52 153 48 131 80 107Z" />
+            <path class="contour contour-two" d="M126 151 C183 111 245 126 302 115 C364 102 422 119 449 160 C476 200 439 239 461 280 C481 321 441 357 391 369 C330 383 281 365 229 389 C179 412 152 370 141 332 C124 282 151 246 124 213 C108 193 104 169 126 151Z" />
+            <path class="route route-main" d="M104 325 C176 288 227 226 297 197 C364 169 374 103 431 80" />
+            <path class="route route-secondary" d="M104 325 C173 318 215 277 297 197" />
+            <path class="route route-tertiary" d="M297 197 C340 227 383 269 420 316" />
+            <g class="map-water" aria-hidden="true"><path d="M0 0 L35 0 C33 64 42 95 25 143 C8 189 21 238 4 281 L0 281Z" /><path d="M493 0 C508 42 497 79 531 111 C568 146 555 193 590 217 L600 215 L600 0Z" /></g>
+            <g class="map-place" aria-hidden="true"><circle cx="103" cy="326" r="5" /><text x="77" y="355">MUMBAI</text></g>
+            <g class="map-marker" data-marker="ambernath" tabindex="0" role="button" aria-label="Open Ambernath villa, 55 kilometres from Mumbai"><circle class="marker-pulse" cx="297" cy="197" r="22" /><circle class="marker-halo" cx="297" cy="197" r="14" /><circle class="marker-dot" cx="297" cy="197" r="5" /><text x="313" y="190">01</text><text x="313" y="207">AMBERNATH</text></g>
+            <g class="map-marker" data-marker="karjat" tabindex="0" role="button" aria-label="Open Karjat villa, 80 kilometres from Mumbai"><circle class="marker-pulse" cx="420" cy="316" r="22" /><circle class="marker-halo" cx="420" cy="316" r="14" /><circle class="marker-dot" cx="420" cy="316" r="5" /><text x="437" y="309">02</text><text x="437" y="326">KARJAT</text></g>
+            <g class="map-marker" data-marker="bhandardara" tabindex="0" role="button" aria-label="Open Bhandardara villa, 185 kilometres from Mumbai"><circle class="marker-pulse" cx="431" cy="80" r="22" /><circle class="marker-halo" cx="431" cy="80" r="14" /><circle class="marker-dot" cx="431" cy="80" r="5" /><text x="447" y="73">03</text><text x="447" y="90">BHANDARDARA</text></g>
+          </svg>
+          <div class="map-footer"><span><i class="route-key"></i> road distance from Mumbai</span><span>not to scale</span></div>
+        </div>
+
+        <div class="stay-detail reveal" aria-live="polite">
+          <div class="stay-image-wrap reveal">
+            <img id="stay-image" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=82" alt="A sunlit modern villa with a pool" width="1200" height="900" />
+            <div class="image-shade"></div>
+            <div class="image-location"><span class="live-pip"></span><span id="image-location-label">01 / AMBERNATH</span></div>
+            <span class="image-caption" id="image-caption">garden calm</span>
+          </div>
+          <div class="stay-copy reveal">
+            <div class="stay-meta reveal"><span id="stay-distance">55 km from Mumbai</span><span class="meta-dot">·</span><span id="stay-time">1 hr 40 min drive</span></div>
+            <h3 id="stay-name" class="reveal">The Garden Villa</h3>
+            <p id="stay-description" class="reveal">A private garden hideaway for long lunches, late check-outs and the easiest kind of togetherness.</p>
+            <div class="stay-tags reveal" id="stay-tags"><span>4 bedrooms</span><span>Private pool</span><span>Pet-friendly</span></div>
+            <button class="text-button reveal" type="button" data-book-selected>Plan this stay <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="mobile-stay-selector" role="tablist" aria-label="Choose a villa location">
+        <button class="location-tab is-active" type="button" role="tab" aria-selected="true" data-location-tab="ambernath"><span>01</span> Ambernath</button>
+        <button class="location-tab" type="button" role="tab" aria-selected="false" data-location-tab="karjat"><span>02</span> Karjat</button>
+        <button class="location-tab" type="button" role="tab" aria-selected="false" data-location-tab="bhandardara"><span>03</span> Bhandardara</button>
+      </div>
+    </div>
+    </section>
+
+    <section class="feeling-section reveal" id="feels-like" aria-labelledby="feeling-title" style="position: relative;">
+      <div class="fire-bg" aria-hidden="true">
+        <div class="fire-layer"></div>
+        <div class="fire-layer"></div>
+        <div class="fire-layer"></div>
+      </div>
+      <div class="section-wrap">
+        <div class="section-kicker light-eyebrow reveal"><span>03</span><span class="kicker-rule"></span><span>The BHAGAT feeling</span></div>
+        <div class="feeling-layout reveal">
+          <div class="reveal">
+            <h2 id="feeling-title" class="reveal">Come for the view.<br /><em>Stay for the in-between.</em></h2>
+            <p class="feeling-copy reveal">The first coffee. The last swim. The conversation that only happens when nobody is checking the time.</p>
+          </div>
+          <div class="ritual-list reveal">
+            <div class="ritual reveal"><span>01</span><div><strong>Slow mornings</strong><p>Fresh air, warm light, nowhere to be.</p></div></div>
+            <div class="ritual reveal"><span>02</span><div><strong>Made for your people</strong><p>Room to be together, space to be alone.</p></div></div>
+            <div class="ritual reveal"><span>03</span><div><strong>Little local detours</strong><p>Markets, trails and the best chai nearby.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-section reveal" id="book" aria-labelledby="booking-title" style="position: relative;">
+      <div class="fire-bg" aria-hidden="true">
+        <div class="fire-layer"></div>
+        <div class="fire-layer"></div>
+        <div class="fire-layer"></div>
+      </div>
+      <div class="section-wrap reveal">
+        <canvas class="booking-fire" aria-hidden="true"></canvas>
+        <div class="booking-card">
+        <div class="booking-intro">
+          <div>
+            <p class="section-kicker"><span>04</span><span class="kicker-rule"></span><span>Make it yours</span></p>
+            <h2 id="booking-title">Start with a<br /><em>quiet hello.</em></h2>
+          </div>
+          <p class="booking-lede">Tell us where you’re headed and we’ll help shape the right kind of weekend.</p>
+        </div>
+        <form class="booking-form reveal" id="booking-form">
+          <div class="form-row form-row-two">
+            <div class="form-field">
+              <label for="booking-name">Full name</label>
+              <div class="field-wrap field-wrap-icon-left">
+                <span class="field-icon field-icon-user" aria-hidden="true"></span>
+                <input id="booking-name" name="name" type="text" autocomplete="name" placeholder="Your name" required />
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="booking-email">Email address</label>
+              <div class="field-wrap field-wrap-icon-left">
+                <span class="field-icon field-icon-mail" aria-hidden="true"></span>
+                <input id="booking-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+          </div>
+
+          <div class="stay-details-heading">
+            <span class="stay-details-text">STAY DETAILS</span>
+          </div>
+
+          <div class="form-row form-row-three">
+            <div class="form-field">
+              <label for="booking-location">Villa</label>
+              <div class="field-wrap field-wrap-icon-left field-wrap-icon-right">
+                <span class="field-icon field-icon-home" aria-hidden="true"></span>
+                <select id="booking-location" name="location" required>
+                  <option value="ambernath">The Garden Villa · Ambernath</option>
+                  <option value="karjat">The Lake Villa · Karjat</option>
+                  <option value="bhandardara">The Mountain Villa · Bhandardara</option>
+                </select>
+                <span class="field-icon field-icon-arrow" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="booking-checkin">Check-in</label>
+              <div class="field-wrap field-wrap-icon-left field-wrap-icon-right">
+                <span class="field-icon field-icon-calendar" aria-hidden="true"></span>
+                <input id="booking-checkin" name="checkin" type="text" placeholder="dd-mm-yyyy" required />
+                <span class="field-icon field-icon-calendar" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="booking-checkout">Check-out</label>
+              <div class="field-wrap field-wrap-icon-left field-wrap-icon-right">
+                <span class="field-icon field-icon-calendar" aria-hidden="true"></span>
+                <input id="booking-checkout" name="checkout" type="text" placeholder="dd-mm-yyyy" required />
+                <span class="field-icon field-icon-calendar" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-row form-row-two form-row-last">
+            <div class="form-field">
+              <label for="booking-guests">Guests</label>
+              <div class="field-wrap field-wrap-icon-left field-wrap-icon-right">
+                <span class="field-icon field-icon-users" aria-hidden="true"></span>
+                <select id="booking-guests" name="guests">
+                  <option>2 guests</option>
+                  <option>4 guests</option>
+                  <option>6 guests</option>
+                  <option>8 guests</option>
+                  <option>10+ guests</option>
+                </select>
+                <span class="field-icon field-icon-arrow" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="booking-note">Anything we should know?</label>
+              <div class="field-wrap field-wrap-icon-left">
+                <span class="field-icon field-icon-message" aria-hidden="true"></span>
+                <input id="booking-note" name="note" type="text" placeholder="A birthday, a pet, a question…" />
+              </div>
+            </div>
+          </div>
+
+          <div class="form-submit-row">
+            <p class="form-note"><span class="secure-mark" aria-hidden="true">✦</span> No payment today. We’ll reply within one day.</p>
+            <button class="button button-request" type="submit">Request this stay <span aria-hidden="true">↗</span></button>
+          </div>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <div id="booking-success" class="booking-success reveal" hidden>
+          <div class="success-icon" aria-hidden="true">✓</div>
+          <div>
+            <h3>Request sent</h3>
+            <p>We’ll check availability and reply within one day. No payment required today.</p>
+          </div>
+          <button class="button button-primary" type="button" onclick="this.closest('.booking-success').hidden = true">Back to form</button>
+        </div>
+      </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Booking modal - warm ivory glass panel -->
+  <div class="booking-modal" id="booking-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Book your stay">
+    <div class="booking-modal-backdrop" id="booking-modal-backdrop"></div>
+    <div class="booking-modal-panel">
+      <button class="booking-modal-close" type="button" aria-label="Close booking form">✕</button>
+      <div class="booking-modal-inner">
+        <div class="booking-intro booking-modal-intro">
+          <div>
+            <p class="section-kicker"><span>04</span><span class="kicker-rule"></span><span>Make it yours</span></p>
+            <h2 id="booking-modal-title">Start with a<br /><em>quiet hello.</em></h2>
+          </div>
+          <p class="booking-lede booking-modal-lede">Tell us where you’re headed and we’ll help shape the right kind of weekend.</p>
+        </div>
+        <form class="booking-form booking-modal-form reveal" id="booking-modal-form">
+          <div class="form-row form-row-two">
+            <div class="form-field">
+              <label for="modal-booking-name">Full name</label>
+              <div class="field-wrap field-wrap-icon-left">
+                <span class="field-icon field-icon-user" aria-hidden="true"></span>
+                <input id="modal-booking-name" name="name" type="text" autocomplete="name" placeholder="Your name" required />
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="modal-booking-email">Email address</label>
+              <div class="field-wrap field-wrap-icon-left">
+                <span class="field-icon field-icon-mail" aria-hidden="true"></span>
+                <input id="modal-booking-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+          </div>
+
+          <div class="stay-details-heading booking-modal-stay-heading">
+            <span class="stay-details-text">STAY DETAILS</span>
+          </div>
+
+          <div class="form-row form-row-three">
+            <div class="form-field">
+              <label for="modal-booking-location">Villa</label>
+              <div class="field-wrap field-wrap-icon-left field-wrap-icon-right">
+                <span class="field-icon field-icon-home" aria-hidden="true"></span>
+                <select id="modal-booking-location" name="location" required>
+                  <option value="ambernath">The Garden Villa · Ambernath</option>
+                  <option value="karjat">The Lake Villa · Karjat</option>
+                  <option value="bhandardara">The Mountain Villa · Bhandardara</option>
+                </select>
+                <span class="field-icon field-icon-arrow" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="modal-booking-checkin">Check-in</label>
+              <div class="field-wrap field-wrap-icon-left field-wrap-icon-right">
+                <span class="field-icon field-icon-calendar" aria-hidden="true"></span>
+                <input id="modal-booking-checkin" name="checkin" type="text" placeholder="dd-mm-yyyy" required />
+                <span class="field-icon field-icon-calendar" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="modal-booking-checkout">Check-out</label>
+              <div class="field-wrap field-wrap-icon-left field-wrap-icon-right">
+                <span class="field-icon field-icon-calendar" aria-hidden="true"></span>
+                <input id="modal-booking-checkout" name="checkout" type="text" placeholder="dd-mm-yyyy" required />
+                <span class="field-icon field-icon-calendar" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-row form-row-two form-row-last">
+            <div class="form-field">
+              <label for="modal-booking-guests">Guests</label>
+              <div class="field-wrap field-wrap-icon-left field-wrap-icon-right">
+                <span class="field-icon field-icon-users" aria-hidden="true"></span>
+                <select id="modal-booking-guests" name="guests">
+                  <option>2 guests</option>
+                  <option>4 guests</option>
+                  <option>6 guests</option>
+                  <option>8 guests</option>
+                  <option>10+ guests</option>
+                </select>
+                <span class="field-icon field-icon-arrow" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="modal-booking-note">Anything we should know?</label>
+              <div class="field-wrap field-wrap-icon-left">
+                <span class="field-icon field-icon-message" aria-hidden="true"></span>
+                <input id="modal-booking-note" name="note" type="text" placeholder="A birthday, a pet, a question…" />
+              </div>
+            </div>
+          </div>
+
+          <div class="form-submit-row">
+            <p class="form-note"><span class="secure-mark" aria-hidden="true">✦</span> No payment today. We’ll reply within one day.</p>
+            <button class="button button-request" type="submit">Request this stay <span aria-hidden="true">↗</span></button>
+          </div>
+          <p class="form-status" id="modal-form-status" role="status" aria-live="polite"></p>
+        </form>
+        <div id="booking-modal-success" class="booking-success reveal" hidden>
+          <div class="success-icon" aria-hidden="true">✓</div>
+          <div>
+            <h3>Request sent</h3>
+            <p>We’ll check availability and reply within one day. No payment required today.</p>
+          </div>
+          <button class="button button-primary" type="button" onclick="document.getElementById('booking-modal-success').hidden = true">Back to form</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer reveal" style="position: relative;">
+    <div class="fire-bg" aria-hidden="true">
+      <div class="fire-layer"></div>
+      <div class="fire-layer"></div>
+      <div class="fire-layer"></div>
+    </div>
+    <div class="footer-inner section-wrap">
+      <div><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">B</span><span class="brand-name">BHAGAT <em>Villa</em></span></a><p class="footer-tagline">Three places to exhale,<br />a little closer than you think.</p></div>
+      <div class="footer-links"><div><p class="footer-label">Explore</p><a href="#stays">Our stays</a><a href="#feels-like">The feeling</a><a href="#book">Plan a stay</a></div><div><p class="footer-label">Say hello</p><a href="mailto:stay@bhagatvilla.com">stay@bhagatvilla.com</a><a href="tel:+919876543210">+91 98765 43210</a><span>Mumbai, Maharashtra</span></div></div>
+    </div>
+    <div class="footer-bottom section-wrap"><span>© 2026 BHAGAT Villa</span><span>Made for slower days</span></div>
+  </footer>
+
+  <script src="liquid-glass.js" defer></script>
+  <script src="topographic.js" defer></script>
+  <script src="water-fill.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
