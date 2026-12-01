@@ -709,6 +709,129 @@ h2 em { color: var(--clay-dark); font-style: italic; font-weight: 400; }
   .booking-header { gap: 40px; }
 }
 
+/* Location Card - static HTML/CSS equivalent of React LocationCard */
+.location-card-section { padding: clamp(80px, 14vw, 120px) 0; background: var(--ivory); }
+
+.location-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+
+.location-card {
+  width: 100%;
+  max-width: 320px;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255,255,255,.7);
+  background: var(--white);
+  color: var(--ink);
+  text-decoration: none;
+  display: block;
+  margin: 0 auto;
+  transition: transform 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.location-card:hover {
+  transform: translateY(-5px);
+}
+
+.location-card-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+.location-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.location-card:hover .location-card-image img {
+  transform: scale(1.05);
+}
+
+.location-card-content {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.location-card-title {
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  font-weight: 400;
+  margin: 0;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: .02em;
+}
+
+.location-card-country {
+  color: var(--muted-ink);
+  font-size: .85rem;
+  margin: 0;
+  font-weight: 400;
+}
+
+.location-card-button {
+  position: relative;
+  display: flex;
+  height: 40px;
+  width: 128px;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 9999px;
+  background: var(--clay-dark);
+  color: var(--white);
+  margin: 0 auto 16px auto;
+  transition: transform 0.2s ease;
+}
+
+.location-card-button:active { transform: scale(0.95); }
+
+.location-card-text {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: opacity 0.1s ease, transform 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+  white-space: nowrap;
+}
+
+.location-card:hover .location-card-text {
+  opacity: 0;
+  transform: translateX(-140%);
+}
+
+.location-card-icon {
+  position: absolute;
+  left: 12px;
+  transform: translateX(0);
+  transition: transform 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.location-card:hover .location-card-icon {
+  transform: translateX(70px);
+}
+
+.location-card-icon svg {
+  width: 16px;
+  height: 16px;
+  color: var(--white);
+}
+
+@media (max-width: 760px) {
+  .location-card { max-width: 100%; }
+  .location-card-image { aspect-ratio: 4 / 3; }
+}
+
 /* Water fill effect for booking buttons */
 .water-fill-btn { position: relative; overflow: hidden; }
 .water-layer { position: absolute; inset: 0; background: linear-gradient(180deg, #00a2ff, #4facfe); transform: translateY(100%); transition: transform 0.4s cubic-bezier(0.23, 1, 0.32, 1); pointer-events: none; z-index: 1; }
