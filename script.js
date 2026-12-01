@@ -6,8 +6,8 @@ const locations = {
     distance: '55 km from Mumbai',
     time: '1 hr 40 min drive',
     caption: 'garden calm',
-    image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85',
-    alt: 'A sunlit modern villa with a pool surrounded by greenery',
+    image: 'images/ambernath/Ambernath villa.jpeg',
+    alt: 'The Garden Villa exterior with pool surrounded by greenery',
     description: 'A private garden hideaway for long lunches, late check-outs and the easiest kind of togetherness.',
     tags: ['4 bedrooms', 'Private pool', 'Garden', 'Pet-friendly'],
     gallery: [
