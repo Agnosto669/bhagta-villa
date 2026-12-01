@@ -166,7 +166,7 @@ input:focus, select:focus { border-color: var(--clay-dark); box-shadow: 0 0 0 4p
 .button-dark:hover { background: var(--clay-dark); color: var(--white); }
 
 /* Success */
-.booking-success { align-items: center; background: rgba(255,255,255,.7); border: 1px solid rgba(255,255,255,.6); border-radius: var(--radius-lg); display: flex; flex-direction: column; gap: 24px; justify-content: center; margin: 38px auto 0; max-width: 100%; padding: 32px; position: relative; text-align: center; z-index: 2; }
+.booking-success { align-items: center; background: rgba(255,255,255,.7); border: 1px solid rgba(255,255,255,.6); border-radius: var(--radius-lg); display: flex; gap: 24px; justify-content: center; margin: 38px auto 0; max-width: 100%; padding: 32px; position: relative; text-align: center; z-index: 2; }
 .success-icon { align-items: center; background: var(--clay-dark); border-radius: 50%; color: white; display: flex; flex: 0 0 48px; font-size: 1.4rem; height: 48px; justify-content: center; width: 48px; }
 .booking-success h3 { color: var(--ink); font-family: var(--serif); font-size: 2rem; font-weight: 400; margin: 2px 0 6px; line-height: 1.2; }
 .booking-success p:not(.eyebrow) { color: var(--muted-ink); margin: 0 0 20px; max-width: 420px; font-size: 1rem; line-height: 1.6; }
@@ -202,8 +202,7 @@ input:focus, select:focus { border-color: var(--clay-dark); box-shadow: 0 0 0 4p
   .footer-inner { flex-direction: column; gap: 40px; align-items: center; text-align: center; }
   .footer-links { justify-content: center; gap: 30px; }
   .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
-  .booking-success { flex-direction: column; gap: 16px; text-align: center; align-items: center; }
-  .booking-success .button { width: auto; min-width: 200px; }
+  .booking-success { flex-direction: column; gap: 20px; text-align: center; }
 }
 
 @media (prefers-reduced-motion: reduce) {
