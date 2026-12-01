@@ -88,6 +88,11 @@ function selectLocation(id) {
     tab.setAttribute('aria-selected', isActive ? 'true' : 'false');
   });
 
+  // Highlight active stay card
+  document.querySelectorAll('.stay-detail').forEach((card) => {
+    card.classList.toggle('is-active', card.dataset.location === id);
+  });
+
   image.classList.add('is-changing');
   window.setTimeout(() => {
     image.src = selected.image;

@@ -220,7 +220,7 @@ h2 em { color: var(--clay-dark); font-style: italic; font-weight: 400; }
 .map-illustration { height: auto; margin: 12px auto 0; max-height: 420px; position: relative; width: 100%; z-index: 1; }
 .map-land { fill: var(--dune); stroke: var(--sage-dark); stroke-width: 1.5; }
 .contour { fill: none; stroke: var(--moss); stroke-dasharray: 3 6; stroke-width: 1; opacity: 0.7; }
-.route { fill: none; stroke: var(--clay-dark); stroke-dasharray: 5 6; stroke-linecap: round; stroke-width: 2.5; }
+.route { fill: none; stroke: var(--clay-dark); stroke-dasharray: 5 6; stroke-linecap: round; stroke-width: 2.5; transition: stroke-dashoffset 1.5s ease; }
 .route-secondary, .route-tertiary { opacity: 0.6; }
 .map-water { fill: var(--moss); opacity: 0.45; }
 .map-place text, .map-marker text { fill: var(--ink); font-family: var(--sans); font-size: 11px; font-weight: 700; letter-spacing: .15em; }
@@ -228,15 +228,51 @@ h2 em { color: var(--clay-dark); font-style: italic; font-weight: 400; }
 .map-marker { cursor: pointer; outline: none; transition: all 0.4s ease; }
 .map-marker text { fill: var(--ink); }
 .marker-dot { fill: var(--clay); stroke: var(--white); stroke-width: 3; transition: all 0.3s ease; }
-.marker-halo { fill: none; stroke: var(--clay-light); stroke-width: 1.5; }
+.marker-halo { fill: none; stroke: var(--clay-light); stroke-width: 1.5; transition: all 0.3s ease; }
 .marker-pulse { animation: marker-pulse 5s ease-out infinite; fill: rgba(196, 138, 94, 0.1); }
 .map-marker:nth-of-type(8) .marker-pulse { animation-delay: 1.2s; }
 .map-marker:nth-of-type(9) .marker-pulse { animation-delay: 2.4s; }
 .map-marker:focus-visible .marker-dot, .map-marker:hover .marker-dot, .map-marker.is-active .marker-dot { fill: var(--white); stroke: var(--clay); stroke-width: 4; r: 7; }
-.map-marker:hover { transform: scale(1.08); }
-.map-footer { border-top: 1px solid rgba(122, 110, 99, 0.15); bottom: 24px; left: 32px; padding-top: 14px; position: absolute; right: 32px; z-index: 1; }
+.map-marker:hover { transform: scale(1.15); }
+.map-marker.is-active { filter: drop-shadow(0 0 8px rgba(196,138,94,.4)); }
+
+/* Active marker styling */
+.map-marker.is-active .marker-dot { fill: var(--white); stroke: var(--clay-dark); stroke-width: 4; r: 7; }
+.map-marker.is-active .marker-halo { stroke: var(--clay-dark); stroke-width: 2; }
+.map-marker.is-active .marker-pulse { animation: none; fill: var(--clay-light); }
+
+/* Map labels on hover */
+.map-marker text { opacity: 0; transition: opacity 0.3s ease, transform 0.3s ease; pointer-events: none; }
+.map-marker:hover text, .map-marker.is-active text { opacity: 1; }
+
+/* Marker index pill */
+.map-marker .marker-index { font-size: 10px; font-weight: 700; fill: var(--white); }
+
+/* Map footer styling */
+.map-footer { border-top: 1px solid rgba(122, 110, 99, 0.15); bottom: 24px; left: 32px; padding-top: 14px; position: absolute; right: 32px; z-index: 1; background: rgba(255,255,255,.6); border-radius: 100px; padding: 8px 16px; display: inline-block; margin-left: auto; margin-right: auto; left: 50%; transform: translateX(-50%); }
 .map-footer span:first-child { align-items: center; display: flex; gap: 10px; }
 .route-key { border-top: 2px dashed var(--clay-dark); display: inline-block; width: 22px; }
+
+/* Interactive route lines */
+.route-main { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: drawRoute 3s ease-out forwards; }
+
+@keyframes drawRoute {
+  to { stroke-dashoffset: 0; }
+}
+
+/* Map panel header styling */
+.map-topline { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; z-index: 2; position: relative; }
+.map-label { color: var(--muted-ink); font-size: .7rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
+.map-compass { color: var(--clay-dark); font-size: .9rem; font-weight: 700; letter-spacing: .05em; }
+
+/* Stay card active state */
+.stay-detail { transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1); }
+.stay-detail.is-active { transform: scale(1.02); box-shadow: 0 24px 70px rgba(22,18,14,.12); }
+
+/* Enhanced stay image */
+.stay-image-wrap { position: relative; overflow: hidden; }
+.stay-image-wrap::before { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(196,138,94,.15) 0%, rgba(90,122,104,.1) 100%); opacity: 0; transition: opacity 0.4s ease; z-index: 2; }
+.stay-detail.is-active .stay-image-wrap::before { opacity: 1; }
 
 /* Stay detail card */
 .stay-detail { background: rgba(255,255,255,.65); border: 1px solid rgba(255,255,255,.6); border-radius: var(--radius-lg); box-shadow: inset 0 1px 0 rgba(255,255,255,.8), 0 20px 60px rgba(22,18,14,.08); display: flex; flex-direction: column; overflow: hidden; transition: transform 0.4s ease, box-shadow 0.4s ease; backdrop-filter: blur(24px) saturate(1.15); z-index: 1; }
