@@ -219,3 +219,48 @@ input:focus, select:focus { border-color: var(--clay-dark); box-shadow: 0 0 0 4p
 .water-fill-btn.water-processing .water-layer { background: linear-gradient(180deg, #00a2ff, #00c8ff); animation: waterPulse 1.5s ease-in-out infinite; }
 .water-fill-btn.water-success .water-layer { background: #18b26b; transform: translateY(0) !important; }
 @keyframes waterPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.85; } }
+
+/* Location Map Section - Ambernath */
+.location-map-card { cursor: pointer; transition: transform 0.3s ease; }
+.location-map-card:hover { transform: translateY(-4px); }
+
+.map-tilt-container { position: relative; width: 100%; max-width: 420px; height: 320px; border-radius: 30px; overflow: hidden; border: 1px solid rgba(255,255,255,.7); box-shadow: 0 24px 60px rgba(22,18,14,.08); margin: 0 auto; }
+
+.map-surface { position: relative; width: 100%; height: 100%; background: rgba(250,246,242,.85); }
+
+.map-gradient { position: absolute; inset: 0; background: radial-gradient(circle at 50% 50%, rgba(196,138,94,.15), transparent 60%); pointer-events: none; }
+
+.map-grid { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.5; }
+
+.map-pin { position: absolute; transform: translate(-50%, -100%); cursor: pointer; transition: transform 0.3s ease, filter 0.3s ease; }
+.map-pin:hover { transform: translate(-50%, -110%) scale(1.1); filter: drop-shadow(0 0 12px rgba(196,138,94,.4)); }
+
+.building { position: absolute; background: rgba(255,255,255,.7); border: 1px solid rgba(255,255,255,.6); border-radius: 6px; box-shadow: inset 0 1px 0 rgba(255,255,255,.9); }
+
+.map-center-glow { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 60px; height: 60px; background: radial-gradient(circle, rgba(196,138,94,.15), transparent); border-radius: 50%; pointer-events: none; opacity: 0.6; }
+
+.map-info { text-align: center; margin-top: 24px; }
+
+.map-info-top { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 8px; }
+
+.map-icon { color: var(--clay-dark); }
+
+.map-status { display: flex; align-items: center; gap: 6px; }
+
+.status-dot { width: 6px; height: 6px; background: var(--clay-dark); border-radius: 50%; animation: statusPulse 2s ease-in-out infinite; }
+
+.map-location { color: var(--ink); font-family: var(--serif-sc); font-size: clamp(1.8rem, 4vw, 2.4rem); font-weight: 400; margin: 4px 0 6px 0; line-height: 1.1; text-transform: uppercase; letter-spacing: .02em; }
+
+.map-coordinates { color: var(--muted-ink); font-family: var(--sans); font-size: .85rem; margin: 0 0 10px 0; font-weight: 400; }
+
+.map-underline { width: 40px; height: 3px; background: var(--clay); border-radius: 2px; margin: 0 auto; }
+
+.map-hint { color: var(--muted-ink); font-size: .75rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; margin-top: 12px; }
+
+@keyframes statusPulse { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
+
+/* Mobile adjustments for location map */
+@media (max-width: 760px) {
+  .map-tilt-container { max-width: 340px; height: 260px; }
+  .location-map-card { padding: 0 16px; }
+}
