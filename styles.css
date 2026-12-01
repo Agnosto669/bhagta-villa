@@ -256,6 +256,8 @@ h2 em { color: var(--clay-dark); font-style: italic; font-weight: 400; }
 /* Interactive route lines */
 .route-main { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: drawRoute 3s ease-out forwards; }
 
+.active-route { stroke-dasharray: 1000; stroke-dashoffset: 1000; transition: stroke-dashoffset 1s ease, opacity 0.3s ease; opacity: 0; }
+
 @keyframes drawRoute {
   to { stroke-dashoffset: 0; }
 }
