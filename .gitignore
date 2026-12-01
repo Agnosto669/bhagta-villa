@@ -1,0 +1,11 @@
+.env
+.env.local
+.env.*.local
+*.env
+*.bak
+node_modules/
+dist/
+build/
+.DS_Store
+*.log
+verification/
