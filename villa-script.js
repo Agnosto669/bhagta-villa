@@ -63,27 +63,6 @@
   });
 })();
 
-/* --- Interactive map tilt effect --- */
-(function () {
-  const container = document.getElementById('ambernath-map-tilt');
-  if (!container) return;
-
-  container.addEventListener('mousemove', (e) => {
-    const rect = container.getBoundingClientRect();
-    const x = e.clientX - rect.left;
-    const y = e.clientY - rect.top;
-    const centerX = rect.width / 2;
-    const centerY = rect.height / 2;
-    const rotateX = ((y - centerY) / centerY) * -5;
-    const rotateY = ((x - centerX) / centerX) * 5;
-    container.style.transform = `perspective(800px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.02)`;
-  });
-
-  container.addEventListener('mouseleave', () => {
-    container.style.transform = 'perspective(800px) rotateX(0) rotateY(0) scale(1)';
-  });
-})();
-
 /* --- Booking Form --- */
 (function () {
   const form = document.getElementById('booking-form');
