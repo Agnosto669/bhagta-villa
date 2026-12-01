@@ -345,30 +345,27 @@ input:focus, select:focus { border-color: var(--clay-dark); box-shadow: 0 0 0 4p
 .location-card-button:active { transform: scale(0.95); }
 
 .location-card-text {
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
   font-size: 0.875rem;
   font-weight: 600;
   letter-spacing: 0.02em;
-  transition: opacity 0.1s ease, transform 0.3s cubic-bezier(0.23, 1, 0.32, 1);
   white-space: nowrap;
+  transition: opacity 0.1s ease, transform 0.3s cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 .location-card:hover .location-card-text {
   opacity: 0;
-  transform: translateX(-140%);
+  transform: translateX(-20px);
 }
 
 .location-card-icon {
-  position: absolute;
-  left: 12px;
-  transform: translateX(0);
+  display: inline-flex;
+  align-items: center;
+  margin-left: 8px;
   transition: transform 0.3s cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 .location-card:hover .location-card-icon {
-  transform: translateX(70px);
+  transform: translateX(20px);
 }
 
 .location-card-icon svg {
