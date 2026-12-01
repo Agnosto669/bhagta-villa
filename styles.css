@@ -38,7 +38,7 @@
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; color: var(--ink); background: var(--ivory); font-family: var(--sans); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; position: relative; overflow-x: hidden; }
+body { margin: 0; color: var(--ink); background: var(--ivory); font-family: var(--sans); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; position: relative; overflow-x: hidden; overflow-wrap: break-word; }
 img { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
 button, input, select { font: inherit; }
@@ -118,7 +118,7 @@ button { cursor: pointer; }
 .hero h1 { font-family: var(--serif); font-size: clamp(3.6rem, 10vw, 8rem); font-weight: 500; letter-spacing: -.03em; line-height: 1; margin: 0 0 24px; max-width: none; color: var(--ink); }
 .hero h1 i, h2 em { color: var(--clay-dark); font-style: italic; font-weight: 400; }
 .hero-intro { color: var(--muted-ink); font-size: clamp(1.1rem, 2vw, 1.3rem); line-height: 1.8; margin: 0 0 40px; max-width: 480px; font-weight: 400; }
-.button { align-items: center; border: 0; border-radius: 100px; display: inline-flex; font-size: .8rem; font-weight: 700; gap: 10px; justify-content: center; letter-spacing: .1em; min-height: 56px; padding: 0 32px; position: relative; overflow: hidden; text-transform: uppercase; transition: all 0.4s ease; }
+.button { align-items: center; border: 0; border-radius: 100px; display: inline-flex; font-size: .8rem; font-weight: 700; gap: 10px; justify-content: center; letter-spacing: .1em; min-height: 56px; padding: 0 32px; position: relative; overflow: hidden; text-transform: uppercase; transition: all 0.4s ease; box-sizing: border-box; }
 .button::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, transparent, rgba(255,255,255,.3), transparent); transform: translateX(-100%); transition: transform 0.6s ease; }
 .button:hover::before { transform: translateX(100%); }
 .button:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(196,138,94,.2); }
@@ -489,7 +489,12 @@ h2 em { color: var(--clay-dark); font-style: italic; font-weight: 400; }
   overflow: hidden;
   text-transform: uppercase;
   transition: transform .2s ease, box-shadow .25s ease;
-  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  box-sizing: border-box;
 }
 .button-request::before {
   content: '';
@@ -558,8 +563,8 @@ h2 em { color: var(--clay-dark); font-style: italic; font-weight: 400; }
   .booking-lede { margin-top: 20px; max-width: 340px; }
   .form-row, .form-row-two, .form-row-three { grid-template-columns: 1fr; gap: 18px; }
   .stay-details-text { font-size: 1.6rem; }
-  .form-submit-row { flex-direction: column-reverse; gap: 20px; }
-  .form-submit-row .button { width: 100%; }
+  .form-submit-row { flex-direction: column; gap: 12px; }
+  .button-request { width: 100%; }
 }
 
 /* Footer - light warm ivory */
@@ -652,8 +657,8 @@ h2 em { color: var(--clay-dark); font-style: italic; font-weight: 400; }
   .booking-form { margin-top: 48px; padding: 32px 24px; }
   .form-row-two, .form-row-three { grid-template-columns: 1fr; gap: 24px; }
   .form-row-last { margin-top: 24px; }
-  .form-submit-row { flex-direction: column-reverse; gap: 20px; }
-  .form-submit-row .button { width: 100%; }
+  .form-submit-row { flex-direction: column; gap: 12px; }
+  .button-request { width: 100%; }
   .booking-success { padding: 32px 24px; margin-top: 32px; }
   .footer-inner { display: block; gap: 50px; }
   .footer-links { display: block; gap: 40px; margin-top: 40px; }
