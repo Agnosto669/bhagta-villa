@@ -273,35 +273,31 @@ document.querySelectorAll('[data-book-selected]').forEach((btn) => {
   });
 });
 
-/* Map markers and location tabs now navigate to the villa page */
+/* Map markers and location tabs update the stay card instead of navigating */
 document.querySelectorAll('[data-marker]').forEach((marker) => {
   const id = marker.dataset.marker;
-  const href = villaPages[id];
-  if (!href) return;
   marker.addEventListener('click', (event) => {
     event.preventDefault();
-    window.location.href = href;
+    selectLocation(id);
   });
   marker.addEventListener('keydown', (event) => {
     if (event.key === 'Enter' || event.key === ' ') {
       event.preventDefault();
-      window.location.href = href;
+      selectLocation(id);
     }
   });
 });
 
 document.querySelectorAll('[data-location-tab]').forEach((tab) => {
   const id = tab.dataset.locationTab;
-  const href = villaPages[id];
-  if (!href) return;
   tab.addEventListener('click', (event) => {
     event.preventDefault();
-    window.location.href = href;
+    selectLocation(id);
   });
   tab.addEventListener('keydown', (event) => {
     if (event.key === 'Enter' || event.key === ' ') {
       event.preventDefault();
-      window.location.href = href;
+      selectLocation(id);
     }
   });
 });
